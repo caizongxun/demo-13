@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="snow-linen">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reserve Your Stay — Solaris Alpine</title>
+  <meta name="description" content="Configure your Engadin suite, alpine season, length of stay, and curated mountain experiences." />
+  <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('sa_theme_v1');
+        if (t === 'snow-linen' || t === 'pine-mist' || t === 'hearth-night') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="page-veil" id="pageVeil" aria-hidden="true"></div>
+
+  <header class="alpine-header" role="banner">
+    <div class="container">
+      <div class="altitude-ribbon">
+        <div class="altitude-ribbon-left">
+          <span>1,840 m · Engadin, Switzerland</span>
+          <span>·</span>
+          <span>18 Private Timber Suites</span>
+        </div>
+        <span>Direct Ski-In · Thermal Springs 38°C</span>
+      </div>
+
+      <div class="nav-dock vt-nav">
+        <a class="brand-crest vt-brand" href="index.html" aria-label="Solaris Alpine Home">
+          <svg class="brand-icon" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <path d="M3 21L10.5 9.5L15.5 16.5L19 12L25 21H3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <circle cx="19.5" cy="7" r="2.2" stroke="currentColor" stroke-width="1.5"/>
+          </svg>
+          <span>Solaris Alpine</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html"><span class="nav-dot" aria-hidden="true"></span>Sanctuary</a>
+          <a class="nav-link" href="suites.html"><span class="nav-dot" aria-hidden="true"></span>Suites &amp; Thermal</a>
+          <a class="nav-link" href="reserve.html" aria-current="page"><span class="nav-dot" aria-hidden="true"></span>Reserve Stay</a>
+        </nav>
+
+        <div class="nav-right">
+          <div class="theme-pills theme-pills-desktop" role="group" aria-label="Color theme">
+            <button class="theme-btn" type="button" data-theme-choice="snow-linen" aria-pressed="true"><span class="dot-swatch sw-linen"></span>Linen</button>
+            <button class="theme-btn" type="button" data-theme-choice="pine-mist" aria-pressed="false"><span class="dot-swatch sw-pine"></span>Pine</button>
+            <button class="theme-btn" type="button" data-theme-choice="hearth-night" aria-pressed="false"><span class="dot-swatch sw-night"></span>Hearth</button>
+          </div>
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-backdrop" id="drawerBackdrop"></div>
+    <div class="drawer-sheet" role="dialog" aria-modal="true" aria-label="Mobile menu">
+      <div class="drawer-top">
+        <span class="brand-crest">Solaris Alpine</span>
+        <button class="drawer-close" id="drawerClose" type="button" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile navigation">
+        <a href="index.html"><span>Sanctuary</span><span>01</span></a>
+        <a href="suites.html"><span>Suites &amp; Thermal</span><span>02</span></a>
+        <a href="reserve.html" aria-current="page"><span>Reserve Stay</span><span>03</span></a>
+      </nav>
+      <div class="drawer-themes" role="group" aria-label="Mobile color theme">
+        <button class="theme-btn" type="button" data-theme-choice="snow-linen" aria-pressed="true"><span class="dot-swatch sw-linen"></span>Linen</button>
+        <button class="theme-btn" type="button" data-theme-choice="pine-mist" aria-pressed="false"><span class="dot-swatch sw-pine"></span>Pine</button>
+        <button class="theme-btn" type="button" data-theme-choice="hearth-night" aria-pressed="false"><span class="dot-swatch sw-night"></span>Hearth</button>
+      </div>
+    </div>
+  </div>
+  <main id="main-content">
+    <section class="subpage-hero" style="padding-bottom:20px;">
+      <div class="container">
+        <div class="eyebrow enter-rise d1">Live Stay Configurator &amp; Concierge</div>
+        <h1 class="display-title enter-rise d2">Design your <em>Engadin</em> retreat.</h1>
+        <p class="lead-copy enter-rise d3" style="margin-bottom:0;">
+          Choose your suite, alpine season, length of stay, and curated mountain experiences. Your elevation profile and CHF estimate update instantly.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad" style="padding-top:18px;">
+      <div class="container config-layout" id="stayConfigurator">
+        <div class="config-panel reveal-soft">
+          <div>
+            <h2 class="cfg-label"><span>1. Select Timber Suite</span><span class="cfg-sub">Breakfast &amp; thermal pool included</span></h2>
+            <div class="choice-grid" role="group" aria-label="Select suite">
+              <button class="choice-btn" type="button" data-suite="larch" aria-pressed="false"><strong>Larch Horizon</strong><span>64 m² · CHF 680/nt</span></button>
+              <button class="choice-btn" type="button" data-suite="hearth" aria-pressed="true"><strong>Granite Hearth Loft</strong><span>82 m² · CHF 840/nt</span></button>
+              <button class="choice-btn" type="button" data-suite="engadin" aria-pressed="false"><strong>Engadin Residence</strong><span>108 m² · CHF 1,050/nt</span></button>
+              <button class="choice-btn" type="button" data-suite="summit" aria-pressed="false"><strong>Summit Penthouse</strong><span>152 m² · CHF 1,480/nt</span></button>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="cfg-label"><span>2. Alpine Season</span><span class="cfg-sub">Adjusts seasonal rate &amp; light</span></h2>
+            <div class="season-row" role="group" aria-label="Select season">
+              <button class="season-btn" type="button" data-season="winter" aria-pressed="true">Winter Powder</button>
+              <button class="season-btn" type="button" data-season="spring" aria-pressed="false">Spring Thaw</button>
+              <button class="season-btn" type="button" data-season="autumn" aria-pressed="false">Golden Larch</button>
+            </div>
+          </div>
+
+          <div class="sliders-row">
+            <div>
+              <h2 class="cfg-label"><label for="nightsSlider">3. Length of Stay</label><strong id="nightsLabel" style="font-family:var(--font-body);font-size:0.9rem;">4 nights</strong></h2>
+              <input class="soft-range" id="nightsSlider" type="range" min="2" max="10" step="1" value="4" />
+            </div>
+            <div>
+              <h2 class="cfg-label"><span>Guests</span><span class="cfg-sub">Max 4</span></h2>
+              <div class="stepper">
+                <button class="step-btn" id="guestMinus" type="button" aria-label="Decrease guests">&minus;</button>
+                <span class="step-val" id="guestCount">2 guests</span>
+                <button class="step-btn" id="guestPlus" type="button" aria-label="Increase guests">+</button>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h2 class="cfg-label"><span>4. Curated Mountain Experiences</span><span class="cfg-sub">Optional</span></h2>
+            <div class="addons-grid" role="group" aria-label="Select curated experiences">
+              <button class="addon-toggle" type="button" data-addon="thermal" aria-pressed="true"><span>Private Dusk Thermal</span><span>+CHF 180</span></button>
+              <button class="addon-toggle" type="button" data-addon="guide" aria-pressed="false"><span>Engadin Ridge Guide</span><span>+CHF 320</span></button>
+              <button class="addon-toggle" type="button" data-addon="tasting" aria-pressed="false"><span>Hearth Tasting Menu</span><span>+CHF 240</span></button>
+              <button class="addon-toggle" type="button" data-addon="transfer" aria-pressed="false"><span>St. Moritz Transfer</span><span>+CHF 140</span></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary-panel reveal-soft" aria-live="polite">
+          <div class="elevation-stage vt-hero">
+            <svg class="elevation-svg" viewBox="0 0 420 132" fill="none" role="img" aria-label="Alpine elevation profile showing Solaris Alpine at 1,840 meters">
+              <rect id="elevSky" class="elev-fill" x="0" y="0" width="420" height="132" rx="14" fill="#D8C5B8" fill-opacity="0.34" />
+              <path id="elevPeak" class="elev-fill" d="M0 112 L78 56 L142 84 L228 28 L314 78 L368 52 L420 96 L420 132 L0 132 Z" fill="#A85E42" fill-opacity="0.32" />
+              <circle cx="228" cy="28" r="5" fill="currentColor" opacity="0.8" />
+              <text x="238" y="32" fill="currentColor" font-size="11" font-family="Carlito, sans-serif">Solaris Lodge · 1,840 m</text>
+            </svg>
+            <p id="seasonNote" style="margin:10px 2px 0;font-size:var(--text-xs);color:var(--ink-soft);">Winter Powder · Direct ski-in trail &amp; 38°C outdoor steam</p>
+          </div>
+
+          <div class="stay-breakdown">
+            <div class="bd-row"><span>Suite &amp; seasonal rate</span><span id="bdSuite">CHF 3,864</span></div>
+            <div class="bd-row"><span>Additional guest supplement</span><span id="bdSeason">Included</span></div>
+            <div class="bd-row"><span>Curated experiences</span><span id="bdAddons">CHF 180</span></div>
+            <div class="bd-total"><span>Estimated Total</span><strong id="bdTotal">CHF 4,044</strong></div>
+          </div>
+
+          <form class="booking-form" id="reserveForm" novalidate>
+            <input type="hidden" id="stayDossierInput" name="stayDossier" value="" />
+            <div class="form-2col">
+              <div class="field">
+                <label for="guestName">Full name</label>
+                <input id="guestName" type="text" placeholder="Lukas Weber" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="guestEmail">Email address</label>
+                <input id="guestEmail" type="email" placeholder="lukas@example.com" autocomplete="email" required />
+              </div>
+            </div>
+            <div class="field">
+              <label for="guestArrival">Preferred arrival month or notes (optional)</label>
+              <textarea id="guestArrival" placeholder="Share preferred dates, dietary preferences, or ski equipment sizes..."></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">Request private reservation</button>
+            <div class="form-status" id="reserveStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-row">
+      <span>&copy; 2026 Solaris Alpine Sanctuary · Via Maistra 42, 7514 Sils Maria, Engadin</span>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Sanctuary</a>
+        <a href="suites.html">Suites &amp; Thermal</a>
+        <a href="reserve.html">Reserve Stay</a>
+      </nav>
+      <span>1,840 m · Year-round thermal hospitality</span>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

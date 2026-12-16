@@ -1,0 +1,97 @@
+/* ==========================================================================
+   SOLARIS ALPINE — Design Tokens & Three-Theme Alpine Palette System
+   Soft Humanist Typography: TeX Gyre Pagella (Display) + Carlito (Body & UI)
+   ========================================================================== */
+
+:root {
+  /* Soft Humanist Typography */
+  --font-display: 'TeX Gyre Pagella', 'Newsreader', 'Palatino Linotype', Georgia, serif;
+  --font-body: 'Carlito', 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.8rem;
+  --text-sm: 0.92rem;
+  --text-base: 1.02rem;
+  --text-md: 1.14rem;
+  --text-lg: clamp(1.3rem, 1.7vw, 1.56rem);
+  --text-xl: clamp(1.8rem, 2.9vw, 2.48rem);
+  --text-2xl: clamp(2.3rem, 4.4vw, 3.6rem);
+
+  /* Calm Proportions & Soft Tracking */
+  --leading-tight: 1.15;
+  --leading-snug: 1.32;
+  --leading-relaxed: 1.66;
+  --tracking-display: -0.014em;
+  --tracking-label: 0.05em;
+
+  /* Tactile Rounded Radii */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  /* Soft Motion Curve */
+  --ease-alpine: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 240ms;
+  --dur-med: 460ms;
+  --dur-slow: 760ms;
+
+  /* Container */
+  --container-max: 1180px;
+  --gutter: clamp(18px, 4vw, 40px);
+
+  /* Theme 1 (Default): Snow Linen — Warm Alpine Snow & Alpenglow Terracotta */
+  --bg: #F6F4F0;
+  --bg-elevated: #FFFFFF;
+  --bg-subtle: #ECE8E1;
+  --bg-veil: rgba(246, 244, 240, 0.96);
+  --ink: #26282A;
+  --ink-soft: #4F5459;
+  --ink-muted: #696F75;
+  --border: rgba(38, 40, 42, 0.11);
+  --border-strong: rgba(38, 40, 42, 0.22);
+  --accent: #A85E42;
+  --accent-hover: #8E4D35;
+  --accent-soft: #F0DFD7;
+  --accent-ink: #FFFFFF;
+  --shadow-soft: 0 12px 32px rgba(38, 40, 42, 0.06);
+  --shadow-lift: 0 20px 44px rgba(38, 40, 42, 0.10);
+}
+
+[data-theme="pine-mist"] {
+  /* Theme 2: Pine Mist — Engadin Spruce & Mineral Granite */
+  --bg: #EFF3F1;
+  --bg-elevated: #FAFBF9;
+  --bg-subtle: #E1E9E5;
+  --bg-veil: rgba(239, 243, 241, 0.96);
+  --ink: #1F2925;
+  --ink-soft: #45564F;
+  --ink-muted: #5C6E67;
+  --border: rgba(31, 41, 37, 0.11);
+  --border-strong: rgba(31, 41, 37, 0.22);
+  --accent: #3E6B5B;
+  --accent-hover: #315649;
+  --accent-soft: #D4E5DD;
+  --accent-ink: #FAFBF9;
+  --shadow-soft: 0 12px 32px rgba(31, 41, 37, 0.06);
+  --shadow-lift: 0 20px 44px rgba(31, 41, 37, 0.10);
+}
+
+[data-theme="hearth-night"] {
+  /* Theme 3: Hearth Night — Warm Timber Fireside Dark Mode */
+  --bg: #181A1C;
+  --bg-elevated: #222528;
+  --bg-subtle: #2C3034;
+  --bg-veil: rgba(24, 26, 28, 0.96);
+  --ink: #F0ECE6;
+  --ink-soft: #CBC5BC;
+  --ink-muted: #9FA6AC;
+  --border: rgba(240, 236, 230, 0.12);
+  --border-strong: rgba(240, 236, 230, 0.24);
+  --accent: #D98D66;
+  --accent-hover: #E5A07D;
+  --accent-soft: #3B2B23;
+  --accent-ink: #181A1C;
+  --shadow-soft: 0 16px 38px rgba(0, 0, 0, 0.34);
+  --shadow-lift: 0 24px 52px rgba(0, 0, 0, 0.46);
+}
